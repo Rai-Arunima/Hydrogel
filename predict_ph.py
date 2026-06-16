@@ -3,10 +3,10 @@ import numpy as np
 import pandas as pd
 import pickle
 
-with open("gradient_boosting_full.pkl", "rb") as f:
+with open("xgboost.pkl", "rb") as f:
     model = pickle.load(f)
 
-image_path = "fullimages/test4.png"
+image_path = "fullimages/test10.png"
 
 img = cv2.imread(image_path)
 
